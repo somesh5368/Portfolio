@@ -46,7 +46,7 @@ export const projects = [
     ],
     liveLink: "https://landlogy.vercel.app/",
     adminLink: "https://landlogy-admin.vercel.app/",
-    githubLink: "https://github.com/Shiva-Singh09/Landlogy",
+    githubLink: "https://github.com/somesh5368/Landlogy",
   },
   {
     id: "whatsapp-debate-agent",
@@ -181,7 +181,7 @@ export const projects = [
     ],
     liveLink: "https://ccms-home.vercel.app/",
     githubLink:
-      "https://github.com/HarshitPandey-2021/Campus-Complaint-Management-System/tree/somesh",
+      "https://github.com/somesh5368/Campus-Complaint-Management-System",
   },
 ];
 
